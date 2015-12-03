@@ -8,7 +8,6 @@
 * [[Système MacOS]]
 
 ### Utilisation
-* [[Les services qu'offre Sirius]]
 * [[Fonctionnement global]]
 * [[Automatic Speech Recognition]]
 * [[Image Matching]]
