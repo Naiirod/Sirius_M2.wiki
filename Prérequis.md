@@ -1,7 +1,7 @@
-### 40Go de stockage
+## 40Go de stockage
 Bien que le fichier proposé par Clarity Lab ne pèse que quelques Mo, l'accumulation des modules tiers ainsi que la base de données de 11Go implique de prévoir une 40aine de Go pour réussir à installer complètement sirius sur sa machine.
 
-### Se procurer les modules tiers
+## Se procurer les modules tiers
 Pour fonctionner Sirius a quelques dépendances :
 
 **Relatif au service de reconnaissance vocale**
