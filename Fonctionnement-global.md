@@ -1,0 +1,1 @@
+![Schéma de fonctionnement Sirius](http://sirius.clarity-lab.org/wp-content/uploads/2015/02/endtoend21-1024x309.png)
