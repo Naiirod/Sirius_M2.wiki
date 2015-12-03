@@ -9,7 +9,7 @@ On retrouve :
 * Microsoft avec **Cortana**
 * Samsung avec **S-Voice**
 
-#### Les positions du Privé et du Libre sur le marché
+#### Les positions du _Privé_ et du _Libre_ sur le marché
 Les IPA sont en constantes évolutions.<br>
 L'avantage des entités privées provient de leur maitrise de la technologie msie en place depuis quelques années, les moyens disponibles ainsi que l'exploitation des données en leur possession.<br>
 Une solution libre, quant à elle, a un fort potentiel car il y a toute une communauté qui peut apporter ses idées et ses moyens, rendant possible une évolution exponentielle à la fois des services que peuvent apporter Sirius mais aussi de la facon de l'utiliser. 
