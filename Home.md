@@ -1,5 +1,5 @@
-Sirius est un projet open source visant à concurrencer les outils d'assistance vocale propriétaire déjà présent sur le marché : Siri (Apple), Cortana (Window), Google Now (Google).
+![Sirius Logo](http://sirius.clarity-lab.org/wp-content/uploads/2015/02/sirius-tx.png)
 
-Ce projet est développé par le Clarity Lab de l'Université de Michigan et soutenue par plusieurs sociétés privées.
+**Sirius est un assistant personel intellignet (IPA) libre capable de répondre à vos requêtes au travers de la compréhension orale ou d'une image**
 
-L'intérêt de Sirius qui est toujours en phase de développement (Fonctionnel uniquement sous Ubuntu pour le moment), c'est qu'il est libre et pourra être customisé.
+Bienvenue sur le wiki Sirius. Veuillez choisir une partie dans le menu de navigation latéral pour commencer votre visite.
